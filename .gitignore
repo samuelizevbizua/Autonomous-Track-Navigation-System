@@ -1,0 +1,54 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+obj/
+Logs/
+MemoryCaptures/
+Recordings/
+
+# Build outputs
+Build/
+Builds/
+build/
+builds/
+*.apk
+*.aab
+*.unitypackage
+
+# Unity local settings and caches
+UserSettings/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and crash dumps
+*.log
+*.stacktrace
+*.tmp
+*.bak
+*.swp
+*.old
+
+# Unity addressables and cache folders that can be regenerated
+AddressablesBinData/*
+DerivedDataCache/
